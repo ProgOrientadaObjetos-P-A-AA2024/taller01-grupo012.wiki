@@ -1,15 +1,19 @@
 GRUPO 12
 INTEGRANTES: 
-            # Leydi Robalino
-            # Alisson Condoy
+            *  Leydi Robalino
+            *  Alisson Condoy
 Taller 1: Creación de un organizador (cuadro sinóptico) gráfico y presentarlo en una Wiki.
 Temática: 1.2 Evolución de los paradigmas de programación:
 
 
 
+![Gráfica Cuadro Sinóptico Moderno Colorido](https://github.com/ProgOrientadaObjetos-P-A-AA2024/taller01-grupo012/assets/147772309/5f328b4b-7e9b-4d07-944c-917f856382a4)
+
+
 
 Bibliografía:
-https://visorweb.utpl.edu.ec/reader/metodologia-de-la-programacion-orientada-a-objetos-1603157739
+Metodología de la programación orientada a objetos (2.ª ed., pp. 9–12). (2013). (2.ª ed.). México: Leobardo López Román. México: Leobardo López Román. https://visorweb.utpl.edu.ec/reader/metodologia-de-la-programacion-orientada-a-objetos-1603157739
+
 
 
 
